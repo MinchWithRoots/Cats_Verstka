@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+
+:root {
+  --basic-green: #68b738;
+  --basic-grey: #f2f2f2;
+  --special-grey-2: #ebebeb;
+  --special-grey: #cdcdcd;
+  --special-grey-2: #666;
+  --special-dark-grey: #444;
+  --special-dark-grey-2: #222;
+  --status-error: #ff8282;
+  --basic-green-2: #5eaa2f;
+}
+
+:root {
+  --font-family: "Oswald", sans-serif;
+  --second-family: "Arial", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 37px;
+  justify-content: space-between;
+  text-align: center;
+  margin-left: 540px;
+}
+
+li {
+  display: flex;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 25px;
+  /* color: #fff; */
+}
+
+a {
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  width: 100%;
+}
+
+.container {
+  margin-left: 110px;
+
+  margin-top: 53px;
+}
+
+.button {
+  padding: 14px 26px;
+  width: 244px;
+  /* height: 54px; */
+  background: var(--basic-green);
+  font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 0%;
+text-transform: uppercase;
+text-align: center;
+color: #fff;
+}
+
+h1 {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 100%;
+  color: #000;
+}
+
+h3 {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #000;
+}
